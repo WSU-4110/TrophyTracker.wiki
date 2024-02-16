@@ -7,6 +7,7 @@
 - Zavaar Shah
 - Yusef Turfe
 - Alberto Cervantes
+- Sukrut Nadigotti
 
 **Topics:**
 
@@ -17,6 +18,7 @@
 - Zavaar Shah
 - Yusef Turfe
 - Alberto Cervantes
+- Sukrut Nadigotti
 
 **Topics:**
 
@@ -25,6 +27,7 @@
 - Pierre Tawfik
 - Venkat Yenduri
 - Zavaar Shah
+- Yusef Turfe
 - Sukrut Nadigotti
 
 **Topics:**
@@ -36,6 +39,7 @@
 - Zavaar Shah
 - Yusef Turfe
 - Alberto Cervantes
+- Sukrut Nadigotti
 
 **Topics:**
 
@@ -46,6 +50,7 @@
 - Zavaar Shah
 - Yusef Turfe
 - Alberto Cervantes
+- Sukrut Nadigotti
 
 **Topics:**
 
@@ -54,6 +59,7 @@
 - Pierre Tawfik
 - Zavaar Shah
 - Yusef Turfe
+- Alberto Cervantes
 - Sukrut Nadigotti
 
 **Topics:**
@@ -65,5 +71,6 @@
 - Zavaar Shah
 - Yusef Turfe
 - Alberto Cervantes
+- Sukrut Nadigotti
 
 **Topics:**
