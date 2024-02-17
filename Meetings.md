@@ -58,19 +58,15 @@
 **Members Attended:**
 - Pierre Tawfik
 - Zavaar Shah
-- Yusef Turfe
-- Alberto Cervantes
 - Sukrut Nadigotti
 
 **Topics:**
 
-## In-Person Meeting - February 14, 2024
+## Online Meeting - February 14, 2024
 **Members Attended:**
 - Pierre Tawfik
 - Venkat Yenduri
 - Zavaar Shah
-- Yusef Turfe
-- Alberto Cervantes
 - Sukrut Nadigotti
 
 **Topics:**
