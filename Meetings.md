@@ -59,6 +59,7 @@
 - Pierre Tawfik
 - Zavaar Shah
 - Sukrut Nadigotti
+- Venkat Yenduri
 
 **Topics:**
 
