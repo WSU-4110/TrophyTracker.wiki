@@ -87,16 +87,21 @@
 - Final review of project requirements before development phase.
 - Assignment of tasks for upcoming sprint.
 
-## Online Meeting - [Date of the Meeting]
+## Online Meeting - Febuary 23, 2024
 **Members Attended:**
-- [List of attendees]
+- Sukrut Nadigotti
+- Venkat Yenduri
+- Zavaar Shah
+- Pierre Tawfik
+- Yusef Turfe
+- Alberto Cervantes
 
 **Topics:**
-1. **Interacting with Achievements**: Current work on functionalities like liking, commenting, viewing, editing, and deleting achievements.
+- **Interacting with Achievements**: Current work on functionalities like liking, commenting, viewing, editing, and deleting achievements.
 
-2. **Interacting with Games**: Discussion on whether to create more pre-defined games in addition to existing ones like Fortnite and GTA V.
+- **Interacting with Games**: Discussion on whether to create more pre-defined games in addition to existing ones like Fortnite and GTA V.
 
-3. **Steam OAuth Provider**: 
+- **Steam OAuth Provider**: 
     - Implementation using [@hyperplay/next-auth-steam](https://www.npmjs.com/package/@hyperplay/next-auth-steam) for user authentication through Steam.
     - Exploration of various Steam API endpoints:
         - [Steam Web API Documentation](https://developer.valvesoftware.com/wiki/Steam_Web_API#Formats)
@@ -107,11 +112,11 @@
         - Global achievement percentages: [GetGlobalAchievementPercentagesForApp API](https://developer.valvesoftware.com/wiki/Steam_Web_API#GetGlobalAchievementPercentagesForApp_.28v0002.29)
         - Obtaining Steam API key: [Steam Community Forum Post](https://steamcommunity.com/discussions/forum/1/5077247524960444296/)
 
-4. **Steam Integration Strategies**: Discussion on cataloging/indexing Steam data and the extent of data cataloging.
+- **Steam Integration Strategies**: Discussion on cataloging/indexing Steam data and the extent of data cataloging.
 
-5. **Achievement Viewing and Sorting**: Implementing features for sorting achievements by author, game, etc.
+- **Achievement Viewing and Sorting**: Implementing features for sorting achievements by author, game, etc.
 
-6. **Moderation Tools**: Introduction of the UserSettings schema for managing user roles and preferences.
+- **Moderation Tools**: Introduction of the UserSettings schema for managing user roles and preferences.
 
-7. **Website Content Development**: Assigning Yusef and Alberto to work on the content for the home page and about page.
+- **Website Content Development**: Assigning Yusef and Alberto to work on the content for the home page and about page.
 
