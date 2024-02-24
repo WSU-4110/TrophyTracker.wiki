@@ -86,3 +86,32 @@
 **Topics:**
 - Final review of project requirements before development phase.
 - Assignment of tasks for upcoming sprint.
+
+## Online Meeting - [Date of the Meeting]
+**Members Attended:**
+- [List of attendees]
+
+**Topics:**
+1. **Interacting with Achievements**: Current work on functionalities like liking, commenting, viewing, editing, and deleting achievements.
+
+2. **Interacting with Games**: Discussion on whether to create more pre-defined games in addition to existing ones like Fortnite and GTA V.
+
+3. **Steam OAuth Provider**: 
+    - Implementation using [@hyperplay/next-auth-steam](https://www.npmjs.com/package/@hyperplay/next-auth-steam) for user authentication through Steam.
+    - Exploration of various Steam API endpoints:
+        - [Steam Web API Documentation](https://developer.valvesoftware.com/wiki/Steam_Web_API#Formats)
+        - Retrieving a list of all Steam games: [GetAppList API](https://api.steampowered.com/ISteamApps/GetAppList/v0002/)
+        - Obtaining user information: [ResolveVanityURL API](https://api.steampowered.com/ISteamUser/ResolveVanityURL/v0001/?key=key_here&vanityurl=uname_here)
+        - Accessing game image banners (example with GTA V): [Game Banner URL](https://cdn.cloudflare.steamstatic.com/steam/apps/271590/hero_capsule.jpg)
+        - Fetching Steam user achievements: [GetPlayerAchievements API](https://api.steampowered.com/ISteamUserStats/GetPlayerAchievements/v0001/?appid=game_id&key=steam_api_key&steamid=76561197972495328)
+        - Global achievement percentages: [GetGlobalAchievementPercentagesForApp API](https://developer.valvesoftware.com/wiki/Steam_Web_API#GetGlobalAchievementPercentagesForApp_.28v0002.29)
+        - Obtaining Steam API key: [Steam Community Forum Post](https://steamcommunity.com/discussions/forum/1/5077247524960444296/)
+
+4. **Steam Integration Strategies**: Discussion on cataloging/indexing Steam data and the extent of data cataloging.
+
+5. **Achievement Viewing and Sorting**: Implementing features for sorting achievements by author, game, etc.
+
+6. **Moderation Tools**: Introduction of the UserSettings schema for managing user roles and preferences.
+
+7. **Website Content Development**: Assigning Yusef and Alberto to work on the content for the home page and about page.
+
