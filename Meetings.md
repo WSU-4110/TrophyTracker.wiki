@@ -120,3 +120,35 @@
 
 - **Website Content Development**: Assigning Yusef and Alberto to work on the content for the home page and about page.
 
+## Online Meeting - March 8, 2024
+**Members Attended:**
+- Sukrut Nadigotti
+- Venkat Yenduri
+- Zavaar Shah
+- Pierre Tawfik
+- Yusef Turfe
+- Alberto Cervantes
+
+**Topics:**
+- **Interacting with Achievements**: Current work on functionalitie ~~liking, commenting, viewing~~, editing, and deleting achievements. Zavaar will finish this up. 
+
+- **Interacting with Games**: Discussion on whether to create more pre-defined games in addition to existing ones. Users will be able to add their own games.
+ - We will most likely be using https://rawg.io/ for game indexing as they have a lot of useful data and a generous API plan. **TODO**.
+
+- **Steam OAuth Provider**: 
+    - Implementation using [@hyperplay/next-auth-steam](https://www.npmjs.com/package/@hyperplay/next-auth-steam) for user authentication through Steam.
+    - Exploration of various Steam API endpoints (will transition to rawg.io)
+
+- **Steam Integration Strategies**: Discussion on cataloging/indexing Steam (now rawg.io) data and the extent of data cataloging. Zavaar will start to work on data ingesting w/ creating games.
+
+- **Achievement Viewing and Sorting**: Implementing features for sorting achievements by author, game, etc. **In planning**.
+
+- **Unit-testing**: Need to setup unit tests for database (or backend) and e2e testing for the frontend to make sure website functions correctly. **Anyone can pick this up.**
+
+- **Contact page**: Setup a working contact page. Form submit data to database? or could send to a discord webhook and reply through email?. **Anyone can pick this up** - planning is needed for this.
+
+- **Moderation Tools**: Introduction of the UserSettings schema for managing user roles and preferences. **In planning**.
+
+- **Website Content Development**: Assigning Yusef and Alberto to work on the content for the home page and about page. **TODO**.
+
+
