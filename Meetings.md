@@ -120,6 +120,29 @@
 
 - **Website Content Development**: Assigning Yusef and Alberto to work on the content for the home page and about page.
 
+## Online Meeting - February 29, 2024
+**Members Attended:**
+- Sukrut Nadigotti
+- Venkat Yenduri
+- Zavaar Shah
+- Pierre Tawfik
+- Yusef Turfe
+- Alberto Cervantes
+
+**Topics:**
+- **System Architecture for Games**: Planning the general system architecture for adding and using new game features.
+
+- **Steam OAuth Provider**: Continuing efforts to implement user authentication through Steam using `@hyperplay/next-auth-steam`. Consideration of alternatives due to potential complexity.
+
+- **Moderation Tools**: Discussion on the creation of moderation tools with a focus on a user role hierarchy. Likely implementation involves a separate collection of roles, distinct from the user profile.
+
+- **Website Content Development**: Efforts to fill out content for the home page and about page. Open for anyone seeking tasks.
+
+- **Achievement Viewing and Sorting**: Planning for features that allow sorting achievements by author, game, etc.
+
+- **General Steam rest API integration**: This may be harder than initially planned because of how poorly documented the api is from further research.
+
+
 ## Online Meeting - March 8, 2024
 **Members Attended:**
 - Sukrut Nadigotti
