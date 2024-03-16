@@ -151,4 +151,50 @@
 
 - **Website Content Development**: Assigning Yusef and Alberto to work on the content for the home page and about page. **TODO**.
 
+## Online Meeting - March 15, 2024
+**Members Attended:**
+- Sukrut Nadigotti
+- Venkat Yenduri
+- Zavaar Shah
+- Pierre Tawfik
+- Yusef Turfe
+- Alberto Cervantes
+
+What I've done over the break:
+
+- completed achievements (liking, commenting [creating, editing, and deleting comments], deleting.
+
+- Completed library (formally known as Games). 
+
+	- The library is essentially a collection of user-added games directly from Steam. All the data is provided via Steam API.
+
+	- Library items (or games) can only be added by logged in users.
+
+	- Library items are not on a per-user basis, it's sitewide.
+
+	- Achievements can only have games from the library
+
+- Modified some of the other schemas when refactoring.
+
+- other small issues like page-wide caching breaking stuff, minor cosmetic issues), proper time stamping.
+ 
+- Still have issues around the mongodb connection pooling.
+
+- also I need to figure out why forcing static on a page ruins the functionality for client components.
+
+	- to me, it seems like forcing static ruins the session provider so sessioning in client components on a static page works 70% of the time. As of now, I am forcing dynamic behavior rather than caching but this isn't a good use of resources and undermines the use of next.js
+
+- TODO (stuff that other people should do):
+
+	- Steam login integration w/next.js. there is an npm package https://www.npmjs.com/package/@hyperplay/next-auth-steam that can facilitate this easily. I already have an api key so just let me know!
+
+	- Proper unit-testing for both frontend (e2e testing) and backend (jest would work). Backend tests can validate db schemas, db queries, and server actions.
+
+	- **Achievement Viewing and Sorting**: Implementing features for sorting achievements by author, game, etc. 
+	- **Contact page**: Setup a working contact page. Form submit data to database? or could send to a discord webhook and reply through email?. **Anyone can pick this up** - planning is needed for this.
+
+	- **Moderation Tools**: Introduction of the UserSettings schema for managing user roles and preferences. **In planning**.
+
+	- **Website Content Development**: Fill out the about us page and the home page. These are still full of boilerplate content.
+
 
