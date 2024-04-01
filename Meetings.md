@@ -220,4 +220,20 @@ What I've done over the break:
 
 	- **Website Content Development**: Fill out the about us page and the home page. These are still full of boilerplate content.
 
+## Online Meeting - April 1, 2024
+
+**Members Attended:**
+- Sukrut Nadigotti
+- Venkat Yenduri
+- Zavaar Shah
+- Pierre Tawfik
+- Yusef Turfe
+- Alberto Cervantes
+
+Discussed the following:
+
+- Started creating product backlog items.
+- TODO: Users page for viewing an dediting user profiles.
+- TODO: Achievement sorting based on **game**, **author**, or **genre**.
+- TODO: User moderation tooling.
 
