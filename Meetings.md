@@ -237,3 +237,19 @@ Discussed the following:
 - TODO: Achievement sorting based on **game**, **author**, or **genre**.
 - TODO: User moderation tooling.
 
+## Online Meeting - April 10, 2024
+
+**Members Attended:**
+- Sukrut Nadigotti
+- Venkat Yenduri
+- Zavaar Shah
+- Pierre Tawfik
+- Yusef Turfe
+- Alberto Cervantes
+
+Discussed the following:
+
+Finish the entire project by end of week:
+- Add all of our unit tests (for asmt 6)
+- User moderation (user role integration) - any moderator can delete ALL comments, posts, etc.
+- Fix caching issues for pages.
