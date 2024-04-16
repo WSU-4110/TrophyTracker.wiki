@@ -95,3 +95,33 @@ What to change
 - Better prioritization
 - Have smaller pull requests as complexities increase
 
+## Apr.16 - Sprint 3 Retro
+
+What went good
+
+- Good converstaions
+- Team syngery
+- Website hit profit (mentally)
+- Website hit profit (spritually)
+- Team accountability
+- Reminiscing on the past
+
+What to change
+
+- Not doing sneaky pr(s)
+- Team members
+- codebase
+- Repurposing commits
+- Not reverting pr(s)
+
+What went wrong
+
+- Powertrips
+- Alberto (consulting)
+- Scamming & mischief 
+- Long meeting
+
+
+
+
+
